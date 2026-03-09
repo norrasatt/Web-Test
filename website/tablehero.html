@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการฮีโร่ Deadlock</title>
+    
+    <link rel="stylesheet" href="tablehero.css">
+    
+</head>
+<body>
+
+    <div class="container">
+        
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 10%;">No.</th>
+                    <th style="width: 40%;">ชื่อฮีโร่</th>
+                    <th style="width: 15%;">ราคา</th>
+                    <th style="width: 15%;">Stock</th>
+                    <th style="width: 20%;"></th>
+                </tr>
+            </thead>
+            <tbody id="hero-table-body">
+    <tr>
+        <td>1</td>
+        <td class="hero-name">Abrams</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(0)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td class="hero-name">Seven</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(1)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td class="hero-name">Wraith</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(2)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td class="hero-name">Vindicta</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(3)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td class="hero-name">Bebop</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(4)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td class="hero-name">Paradox</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(5)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td class="hero-name">Grey Talon</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(6)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td class="hero-name">Ivy</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(7)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td class="hero-name">Infernus</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(8)">สั่งซื้อ</button>
+        </td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td class="hero-name">Haze</td>
+        <td class="price">150</td>
+        <td class="stock">10</td>
+        <td>
+            <input type="number" class="buy-amount" value="1" min="1" style="width: 45px; margin-right: 5px;">
+            <button class="btn-order" onclick="buyHero(9)">สั่งซื้อ</button>
+        </td>
+    </tr>
+</tbody>
+              
+            </tbody>
+        </table>
+
+        <!-- ส่วน กดปุ่ม คิดเงิน -->
+         <div class="summary-box">
+        <div class="summary-item">
+            <span>จำนวนที่สั่งซื้อทั้งหมด:</span>
+            <span id="total-items">0 รายการ</span>
+        </div>
+        <div class="summary-item">
+            <span>ราคารวม (ก่อนส่วนลด):</span>
+            <span id="subtotal">0.00 บาท</span>
+        </div>
+        <div class="summary-item" id="discount-row" style="display: none;">
+            <span class="discount-text">ส่วนลด (10% เมื่อซื้อเกิน 5 รายการ):</span>
+            <span id="discount-amount" class="discount-text">0.00 บาท</span>
+        </div>
+        <div class="summary-item">
+            <span>ภาษีมูลค่าเพิ่ม (VAT 7%):</span>
+            <span id="vat-amount">0.00 บาท</span>
+        </div>
+        <div class="summary-item total-price">
+            <span>ยอดชำระสุทธิ:</span>
+            <span id="grand-total">0.00 บาท</span>
+        </div>
+        <button class="btn-order" style="width:100%; margin-top:10px; background:#85e4bf; color:#fff;" onclick="resetCart()">ล้างตะกร้า/เติม Stock</button>
+    </div>
+
+    <script src="tablehero.js"></script>
+</body>
+</html>

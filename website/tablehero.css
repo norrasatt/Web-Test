@@ -1,0 +1,75 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #12b476;
+    color: white;
+    padding: 12px;
+    border: 1px solid #000;
+    font-weight: normal;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    color: #333;
+}
+
+.hero-name {
+    text-align: left;
+    padding-left: 20px;
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color:#accff0;
+}
+
+/* ปุ่มสั่งซื้อ */
+.btn-order {
+    background-color: white;
+    border: 1px solid #999;
+    padding: 4px 12px;
+    cursor: pointer;
+    border-radius: 2px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.btn-order:hover:not(:disabled) {
+    background-color: #eee;
+}
+
+.btn-order:disabled {
+    background-color: #ddd;
+    cursor: not-allowed;
+    color: #888;
+}
+
+/* ส่วนสรุปเงิน */
+.summary-box {
+    width: 90%;
+    max-width: 800px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-top: 4px solid #12b476;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.total-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #d9534f;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}

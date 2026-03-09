@@ -1,0 +1,171 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200;
+    margin: 0 auto;
+}
+
+/* ส่วนเมนู */
+nav{
+    padding: 1rem ;
+    background-color: #4c21e8;
+}
+.nav-con{
+    display: flex; /* จัดเรียงไอเทมต่างๆ ในcontainer  */
+    justify-content: space-between;
+}
+
+
+.logo a{
+    font-size: 2rem;
+    color: #fff;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+.menu li{
+    margin: 0 1rem;
+}
+.menu li a{
+    color: #fff;
+    text-decoration: none;
+}
+.menu li a:hover {
+    outline: 3px solid orange;
+}
+
+/* ส่วนเนื้อหาหลัก  */
+.maincontent{
+    background-color: #eae4e4;
+}
+.maincontent-con{
+    display: flex;
+}
+.maincontent-info{
+    width: 100%;
+    padding: 2rem;
+}
+.maincontent-info h3{
+    font-size: 2rem;
+}
+.maincontent-info p{
+    margin: 1rem 0;
+}
+.maincontent-info .maincontent-btn{
+    background-color: #edf57f;
+    color: #6649ce;
+    padding: 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.maincontent-img{
+    width: 100%;
+    height: 100%;
+    padding: 2rem;
+}
+
+
+/* ส่วนายการ */
+/* .content-con{ */
+.content{
+    background-color: aquamarine;
+    height: 600px;
+}
+.content-con{
+    display: grid;
+    grid-template-columns:auto auto auto;
+    column-gap: 1.5rem ;
+    text-align: center;
+    aspect-ratio: 1/1;
+}
+.content-title{
+    margin: 2rem 0;
+    color: rgb(192, 203, 212);
+    background-color: #6649ce;
+}
+.content-item img{
+    width: 220px;
+    height: 300px;
+}
+.content-item h4{
+    margin-top: 1rem;
+}
+.content-item p{
+    margin: 1rem 0 ;
+}
+.content-item a{
+    display: inline-block;
+    color: #fff;
+    background-color: #cd6363;
+    padding: 0.5rem 1rem;
+    border-radius:  5px; ;
+}
+
+
+.Developer{
+    background-color: #eae4e4;
+}
+
+.developer-con{
+    display:  flex; 
+    align-items: flex-start;
+}
+.developer-title{
+    width: 100%;
+    padding: 2rem; /* ระยะห่างจากขอบ */
+}
+
+.developer-title h3{
+    font-size: 2rem;
+}
+
+.developer-title p{
+    margin: 1rem  0;
+}
+
+.developer-img{
+    padding: 2rem;
+    margin-left: auto;
+    margin-right: 100px; 
+}
+
+/* ส่วนfooter */
+.footer-top{
+    margin-top: 2rem;
+    padding: 3rem;
+    background-color: azure;
+    color:black;
+}
+.footer-top-con{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 2rem;
+}
+.footer-top-item-con{
+    display: flex;
+    margin: 1rem 0;
+}
+.footer-top-item-con .date{
+    background-color:#fff ;
+    color: #141313;
+    padding: 0.5rem;
+    border-radius: 5px;
+    text-decoration: center;
+    margin-right: 10px;
+}
+
+.footer-top-item:nth-child(2)h4,
+.footer-top-item:nth-child(3)h4{
+    margin-bottom: 1rem;
+}
+.footer-bottom{
+    background-color: #eae4e4;
+    padding: 1rem;
+    text-align: center;
+}

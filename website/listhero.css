@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-con{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-gap: 1rem;
+}
+
+.hero-item{
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+    outline: 3px solid white;
+}
+
+.hero-item:hover{
+    outline: 3px solid orange;
+}
+
+.hero-detail{
+    padding: 1rem;
+    background-color: rgb(155, 200, 316);
+}
+
+.hero-img img{
+    width: 100%;
+}
+
+.hero-role{
+    display: flex;
+    padding: 1rem;
+    background-color: rgb(195, 244, 146);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-dmg{
+    font-size: 12px;
+}
+
+.content-item a{
+    display: inline-block;
+    color: #fff;
+    background-color: #cd6363;
+    padding: 0.5rem 1rem;
+    border-radius:  5px; ;
+}
